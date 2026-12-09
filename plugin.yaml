@@ -1,0 +1,4 @@
+name: aihub-gemini
+kind: model-provider
+version: 0.1.0
+description: AIHub Gemini native provider
